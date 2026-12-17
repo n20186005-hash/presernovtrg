@@ -10,6 +10,7 @@ import {
 import { getAttraction } from '@/data/attractions';
 import { TOPIC_SLUGS, topicLocales } from '@/data/topics';
 
+const MAP_UPDATED = new Date('2026-12-17');
 const LAST_UPDATED = new Date('2026-10-23');
 const NEARBY_UPDATED = new Date('2026-11-23');
 
@@ -44,10 +45,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ? localeUrl(X_DEFAULT_LOCALE, slug)
       : localeUrl(locales[0], slug);
 
+    const lastModified = slug === 'map'
+      ? MAP_UPDATED
+      : getAttraction(slug) || slug === PRESS_COVERAGE || slug === EDITORIAL_INTERVIEW
+        ? NEARBY_UPDATED
+        : LAST_UPDATED;
+
     // One entry per published language version, each with its own canonical.
     return locales.map((locale) => ({
       url: localeUrl(locale, slug),
-      lastModified: getAttraction(slug) || slug === PRESS_COVERAGE || slug === EDITORIAL_INTERVIEW ? NEARBY_UPDATED : LAST_UPDATED,
+      lastModified,
       changeFrequency: 'monthly' as const,
       priority: 0.7,
       alternates: { languages },

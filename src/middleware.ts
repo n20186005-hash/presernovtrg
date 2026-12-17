@@ -17,77 +17,28 @@ const BAD_PATH_TOKENS = [
   encodeURIComponent(':*'),
 ];
 
-function parseHost(raw: string | null): { hostname: string; port: string } {
-  if (!raw) return { hostname: '', port: '' };
-  try {
-    const host = raw.trim().toLowerCase();
-    const bracket = host.indexOf(']');
-    if (host.startsWith('[') && bracket > -1) {
-      const rest = host.slice(bracket + 1);
-      const portMatch = rest.match(/^:(\d+)$/);
-      return {
-        hostname: host.slice(0, bracket + 1),
-        port: portMatch ? portMatch[1] : '',
-      };
-    }
-    const idx = host.lastIndexOf(':');
-    if (idx === -1) return { hostname: host, port: '' };
-    const maybePort = host.slice(idx + 1);
-    if (/^\d+$/.test(maybePort)) {
-      return { hostname: host.slice(0, idx), port: maybePort };
-    }
-    return { hostname: host, port: '' };
-  } catch {
-    return { hostname: '', port: '' };
-  }
+function canonicalUrl(request: NextRequest) {
+  const target = new URL(request.nextUrl.toString());
+  target.protocol = CANONICAL_HOST_PARSED.protocol;
+  target.hostname = CANONICAL_HOSTNAME;
+  target.port = CANONICAL_HOST_PARSED.port;
+  return target;
 }
 
 function getCanonicalRedirectUrl(request: NextRequest) {
-  const hostHeader =
-    request.headers.get('x-forwarded-host') ||
-    request.headers.get('host') ||
-    request.nextUrl.host ||
-    '';
-  const { hostname: incomingHostname, port: incomingPort } = parseHost(hostHeader);
+  const host = request.headers.get('x-forwarded-host') ||
+    request.headers.get('host') || request.nextUrl.host;
+  const protocol = request.headers.get('x-forwarded-proto')?.split(',')[0].trim().toLowerCase()
+    || request.nextUrl.protocol.replace(/:$/, '');
 
-  const needsHostRedirect = incomingHostname !== CANONICAL_HOSTNAME;
-  if (!needsHostRedirect) return null;
-
-  const protocol =
-    request.headers.get('x-forwarded-proto') ||
-    CANONICAL_HOST_PARSED.protocol.replace(/:$/, '') ||
-    'https';
-
-  const canonicalPort = parseHost(CANONICAL_HOST).port;
-  const port = canonicalPort ? canonicalPort : incomingPort;
-
-  const target = new URL(request.nextUrl.toString());
-  target.protocol = protocol;
-  target.hostname = CANONICAL_HOSTNAME;
-  target.port = port;
-  target.hash = request.nextUrl.hash;
-  return target;
+  if (host.toLowerCase() === CANONICAL_HOST && protocol === 'https') return null;
+  return canonicalUrl(request);
 }
 
 function getBadPathRedirectUrl(request: NextRequest) {
   const pathname = request.nextUrl.pathname;
   const hasBadToken = BAD_PATH_TOKENS.some((token) => pathname.includes(token));
   if (!hasBadToken) return null;
-
-  const protocol =
-    request.headers.get('x-forwarded-proto') ||
-    CANONICAL_HOST_PARSED.protocol.replace(/:$/, '') ||
-    'https';
-
-  const hostHeader =
-    request.headers.get('x-forwarded-host') ||
-    request.headers.get('host') ||
-    request.nextUrl.host ||
-    CANONICAL_HOST;
-  const { hostname: incomingHostname, port: incomingPort } = parseHost(hostHeader);
-  const hostname = incomingHostname || CANONICAL_HOSTNAME;
-  const canonicalPort = parseHost(CANONICAL_HOST).port;
-  const port = canonicalPort ? canonicalPort : incomingPort;
 
   const cleanPathname =
     pathname
@@ -103,10 +54,7 @@ function getBadPathRedirectUrl(request: NextRequest) {
       .filter(Boolean)
       .join('/');
 
-  const target = new URL(request.nextUrl.toString());
-  target.protocol = protocol;
-  target.hostname = hostname === CANONICAL_HOSTNAME ? hostname : CANONICAL_HOSTNAME;
-  target.port = port;
+  const target = canonicalUrl(request);
   target.pathname = cleanPathname ? `/${cleanPathname}` : '/';
   target.hash = request.nextUrl.hash;
   return target;
@@ -145,6 +93,10 @@ export default function middleware(request: NextRequest) {
     );
     return res;
   }
+  // Metadata files share the canonical origin but have no locale prefix.
+  if (request.nextUrl.pathname === '/sitemap.xml' || request.nextUrl.pathname === '/robots.txt') {
+    return NextResponse.next();
+  }
   const res = intlMiddleware(request) as NextResponse;
   try {
     if (res && 'headers' in res) {
@@ -157,5 +109,5 @@ export default function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ['/((?!api|_next|_vercel|.*\\..*).*)'],
+  matcher: ['/sitemap.xml', '/robots.txt', '/((?!api|_next|_vercel|.*\\..*).*)'],
 };
