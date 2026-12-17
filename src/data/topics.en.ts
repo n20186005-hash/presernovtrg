@@ -181,88 +181,63 @@ export const EN_TOPICS: Record<TopicSlug, TopicContent> = {
 
   map: {
     slug: 'map',
-    title: 'Pre\u0161eren Square Map: Entrances, Streets & Meeting Points',
-    description:
-      'Orientation for Pre\u0161ernov trg: the four ways in, which streets lead where, the easiest meeting points, and the mistakes visitors make with Ljubljana\u2019s squares.',
-    h1: 'Pre\u0161eren Square: Map, Entrances & Meeting Points',
-    intro:
-      'The square is small, round and surrounded by lookalike streets \u2014 which is exactly why people get lost within 100 metres of it. This page gives you the mental map: what lies on each side, which streets lead where, and where to stand when you are waiting for someone.',
+    title: 'Prešernov trg, Ljubljana: Square Map & Triple Bridge Walk',
+    description: 'Find Prešeren Square by the pink church and the poet’s statue. Cross the Triple Bridge for Town Hall or turn left for the market and walk back along the river.',
+    h1: 'Prešeren Square in Ljubljana: a walk across the Triple Bridge',
+    intro: 'Can you see the pink Franciscan church across the water? You’re looking at Prešernov trg from the Old Town. Cross towards the church to reach the square. If you’re already beside the statue of France Prešeren, the walk starts here.',
     facts: [
-      { label: 'Address', value: 'Pre\u0161ernov trg 1, 1000 Ljubljana' },
-      { label: 'Coordinates', value: '46.0515 N, 14.5061 E' },
-      { label: 'Google Maps Plus Code', value: '3G24+HC Ljubljana, Slovenia' },
-      { label: 'West exit', value: 'Triple Bridge (Tromostovje) across the Ljubljanica' },
-      { label: 'North exit', value: 'Old-town lanes towards Mestni trg and the Town Hall' },
-      { label: 'South side', value: 'Riverside promenade along the Ljubljanica' },
-      { label: 'North-east exit', value: 'Slovenska cesta towards the bus & train station' },
+      { label: 'Square on the map', value: 'Prešernov trg (Prešeren Square)' },
+      { label: 'River crossing', value: 'Tromostovje (Triple Bridge)' },
+      { label: 'Meeting point', value: 'At the foot of the Prešeren monument, facing the bridge' },
     ],
     sections: [
       {
         id: 'sides',
-        title: 'What lies on each side',
+        title: 'Find the middle bridge',
         paragraphs: [
-          'The square is bounded by its landmarks: the Triple Bridge leads south towards the old town, the Franciscan Church stands to the north, Secession fa\u00e7ades frame the square, and the Pre\u0161eren monument stands at the centre. Once you fix those four facts, the square stops being a maze.',
-          'The river runs just south of the church. From the square you can drop to the riverside promenade in under a minute, which is the fastest way to reach the market and the Dragon Bridge on foot.',
+          'Stand with the church behind you and look towards the river. Follow the line of the lamps and stone balustrades to pick out three crossings. The original stone bridge is in the middle. Jože Plečnik added the two angled footbridges on either side.',
+          'Take the middle bridge for a straight view down Stritarjeva ulica. Pause off to one side on the far bank and look back. From here you can see how the three spans fan out towards the square.',
         ],
       },
       {
         id: 'entries',
-        title: 'The four ways in',
+        title: 'Straight to Town Hall or left to the market?',
         bullets: [
-          'From the west \u2014 over the Triple Bridge from Republic Square (Trg republike) and the left bank.',
-          'From the north \u2014 through the pedestrian lanes of the old town, about 4\u20136 minutes from Mestni trg and the Town Hall.',
-          'From the south-east \u2014 up from the riverside promenade, which connects to the market and the Dragon Bridge.',
-          'From the north-east \u2014 along Slovenska cesta from the bus and train station, about a 10-minute walk.',
+          'For Town Hall, keep the church behind you and follow Stritarjeva ulica away from the river. The fountain marks the point where the street opens onto Mestni trg. To return, retrace your steps towards the pink façade.',
+          'For the Central Market, turn left immediately after crossing. Follow the colonnade with the river on your left. Even when the stalls are packed away, the row of columns marks the market side of the river.',
         ],
       },
       {
         id: 'meeting',
-        title: 'Easy meeting points',
-        paragraphs: [
-          'The default is \u201cpod spomenikom\u201d \u2014 under the Pre\u0161eren monument. It is visible from every entrance, impossible to miss, and what locals will suggest.',
-          'Backups that also work: the steps of the pink church on the north side, the middle span of the Triple Bridge, or any of the caf\u00e9 terraces on the north side. If you arrange a meeting point with a group, name the landmark, not the street \u2014 street names around the square change every block.',
+        title: 'A short loop back to the statue',
+        steps: [
+          'From the market colonnade, look for the bronze figures on Mesarski most (Butchers’ Bridge). Cross here to Petkovškovo nabrežje.',
+          'Turn left at the end of the bridge. Keep the water on your left and look across at the market arcades you just walked beside.',
+          'When you reach the Triple Bridge, stay on this bank. Walk into the square towards the statue. If you cross again, you’ll be back on the market side.',
         ],
       },
       {
         id: 'mistakes',
-        title: 'Orientation mistakes to avoid',
-        bullets: [
-          'Pre\u0161eren Square is not Congress Square (Kongresni trg): that one sits further north-west by the castle and the university, about a 6\u20138 minute walk away.',
-          'The castle is not \u201cjust behind\u201d the square \u2014 it is a 15\u201320 minute uphill walk through the old town.',
-          'The market is not on the square \u2014 it is about 8\u201310 minutes away along the river.',
-          'Cars cannot reach the square; if your driver says \u201cI\u2019ll drop you at Pre\u0161eren Square\u201d, they mean the pedestrian edge, a 1\u20132 minute walk in.',
+        title: 'Meeting someone coming from the other side',
+        paragraphs: [
+          '“By the bridge” leaves six possible ends to choose from. Send a more precise message: “I’m at the foot of the poet’s statue on the side facing the river.” If the square is crowded, agree to meet beside the church steps, clear of the entrance.',
         ],
       },
     ],
     faq: [
-      {
-        question: 'How do I find Pre\u0161eren Square from the bus station?',
-        answer:
-          'Leave the station and follow Slovenska cesta south-west for about 700 m \u2014 roughly a 10-minute walk. The square opens up in front of you; the Triple Bridge is straight ahead.',
-      },
-      {
-        question: 'Is Pre\u0161eren Square the same as Congress Square?',
-        answer:
-          'No. Congress Square (Kongresni trg) lies north-west of the old town near the castle. The two are a 6\u20138 minute walk apart and look quite different \u2014 keep the names straight when booking or meeting.',
-      },
-      {
-        question: 'Where do locals meet at Pre\u0161eren Square?',
-        answer:
-          'Under the Pre\u0161eren monument \u2014 \u201cpod spomenikom\u201d. It is the standard rendezvous point in Ljubljana.',
-      },
-      {
-        question: 'Can I drive to the square?',
-        answer:
-          'No. The square and the surrounding old town are a pedestrian zone. Park at an edge-of-centre garage and walk in, or ask a taxi to drop you at the pedestrian edge.',
-      },
-      {
-        question: 'What is the closest river access from the square?',
-        answer:
-          'The riverside promenade starts a minute south of the church. From there, the market is an easy 8\u201310 minute walk along the water.',
-      },
+      { question: 'What should I type into my map app?', answer: 'Search for Prešernov trg, Ljubljana. A pin for Tromostovje can put you halfway across the river, away from the statue.' },
+      { question: 'Is Mestni trg another name for Prešeren Square?', answer: 'They are on opposite banks. Mestni trg is by Town Hall. For Prešernov trg, follow Stritarjeva ulica across the Triple Bridge towards the pink church.' },
+      { question: 'Do I need to take the stairs by the bridge?', answer: 'The stairs on the side bridges descend to riverside terraces. Stay on the bridge deck to reach the streets on the opposite bank.' },
+      { question: 'Can I see all three bridges without doing the loop?', answer: 'Yes. Cross the central span and look back from the far end, then return on one of the side bridges for a different angle.' },
+      { question: 'What if I reach the fountain but want the market?', answer: 'Walk back along Stritarjeva ulica. Just before the bridge, turn right towards the colonnade and stay on the Old Town bank.' },
+      { question: 'How do I get back if I’m already on Petkovškovo nabrežje?', answer: 'At Butchers’ Bridge, face the market across the water. Turn right along the embankment and follow it to the Triple Bridge. You are already on the square’s bank.' },
     ],
-    related: ['station-to-square', 'one-hour-walk', 'triple-bridge', 'congress-square'],
-    updated: 'Sources: Visit Ljubljana, OpenStreetMap geometry. Distances checked October 2026.',
+    sources: [
+      { label: 'Visit Ljubljana – Triple Bridge', href: 'https://www.visitljubljana.com/en/poi/triple-bridge' },
+      { label: 'Visit Ljubljana – Butchers’ Bridge', href: 'https://www.visitljubljana.com/en/poi/butchers-bridge' },
+    ],
+    related: ['mestni-trg', 'central-market', 'butchers-bridge', 'river-bridges-walk', 'station-to-square', 'triple-bridge'],
+    updated: 'Walking directions reviewed in December 2026.',
   },
 
   'triple-bridge': {

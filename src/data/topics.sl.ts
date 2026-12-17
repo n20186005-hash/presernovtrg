@@ -180,86 +180,63 @@ export const SL_TOPICS: Partial<Record<TopicSlug, TopicContent>> = {
 
   map: {
     slug: 'map',
-    title: 'Zemljevid Prešernovega trga: vhodi, ulice in zborna mesta',
-    description:
-      'Orientacija na Prešernovem trgu: štirje vhodi, kam vodijo ulice, najlažja zborna mesta in napake, ki jih obiskovalci delajo med ljubljanskimi trgi.',
-    h1: 'Prešernov trg: zemljevid, vhodi in zborna mesta',
-    intro:
-      'Trg je majhen, okrogel in obdan z ulicami, ki si med seboj podobajo — zato se ljudje zgubijo do 100 metrov od njega. Ta stran poda miselni zemljevid: kaj je na vsaki strani, kam vodijo ulice in kje stati, ko čakate koga.',
+    title: 'Prešernov trg v Ljubljani: čez Tromostovje do tržnice',
+    description: 'Kako prepoznati Prešernov trg, kje se dobiti in kam zaviti čez Tromostovje? Izberite pot do Mestne hiše ali se čez Mesarski most vrnite na trg.',
+    h1: 'Prešernov trg v Ljubljani in sprehod čez Tromostovje',
+    intro: 'Vidite rožnato frančiškansko cerkev na drugem bregu Ljubljanice? Potem s strani starega mestnega jedra gledate na Prešernov trg. Čez Tromostovje se odpravite proti cerkvi. Če že stojite ob Prešernovem spomeniku, ste na izhodišču sprehoda.',
     facts: [
-      { label: 'Naslov', value: 'Prešernov trg 1, 1000 Ljubljana' },
-      { label: 'Koordinate', value: '46,0515 N, 14,5061 E' },
-      { label: 'Koda Plus Code za Google zemljevide', value: '3G24+HC Ljubljana, Slovenija' },
-      { label: 'Zahodni izhod', value: 'Tromostovje prek Ljubljanice' },
-      { label: 'Severni izhod', value: 'Uličice starega mesta proti Mestnemu trgu in rotovžu' },
-      { label: 'Južna stran', value: 'Nabrežje ob Ljubljanici' },
-      { label: 'Severovzhodni izhod', value: 'Slovenska cesta proti avtobusni in železniški postaji' },
+      { label: 'Izhodišče', value: 'Prešernov trg ob frančiškanski cerkvi' },
+      { label: 'Prečkanje Ljubljanice', value: 'Tromostovje' },
+      { label: 'Mesto srečanja', value: 'Ob vznožju Prešernovega spomenika na strani, obrnjeni proti reki' },
     ],
     sections: [
       {
         id: 'strani',
-        title: 'Kaj je na vsaki strani',
+        title: 'Kateri od treh mostov je srednji?',
         paragraphs: [
-          'Trg omejujejo znamenitosti: Tromostovje vodi proti jugu, rožnata frančiškanska cerkev stoji na severu, secesijske fasade pa obdajajo trg, Prešernov spomenik pa stoji v sredini. Ko imaš te štiri dejstva, trg neha biti labirint.',
-          'Reka teče tik južno od cerkve. S trga se lahko v manj kot minuti spustite na nabrežje, kar je najhitreja peš pot do tržnice in Zmajskega mostu.',
+          'Frančiškanski cerkvi obrnite hrbet in poglejte proti Ljubljanici. Po vrstah svetilk in kamnitih ograj boste razločili tri mostove. Na sredini je najstarejši, kamniti most. Jože Plečnik mu je na vsaki strani dodal po en most za pešce.',
+          'Po srednjem mostu se vam odpre pogled naravnost po Stritarjevi ulici. Na drugem bregu stopite malo vstran in se ozrite nazaj. Od tod lepo vidite, kako se trije mostovi pahljačasto razpirajo proti trgu.',
         ],
       },
       {
         id: 'vhodi',
-        title: 'Štirje vhodi',
+        title: 'Naravnost do Mestne hiše ali levo na tržnico?',
         bullets: [
-          'Z zahoda — prek Tromostovja z Trga republike in levega brega.',
-          'Z severa — skozi peš uličice starega mesta, 4–6 minut od Mestnega trga in rotovža.',
-          'Z jugovzhoda — z nabrežja, ki vodi do tržnice in Zmajskega mostu.',
-          'Z severovzhoda — po Slovenski cesti od avtobusne in železniške postaje, približno 10 minut hoda.',
+          'Do Mestne hiše nadaljujte naravnost po Stritarjevi ulici, stran od reke. Pri Robbovem vodnjaku se ulica odpre na Mestni trg. Za vrnitev pojdite po isti ulici proti rožnatemu pročelju cerkve.',
+          'Za obisk osrednje tržnice takoj za mostom zavijte levo. Hodite ob Plečnikovih arkadah tako, da bo Ljubljanica na vaši levi. Po stebrišču boste tržnico prepoznali tudi takrat, ko bodo stojnice že pospravljene.',
         ],
       },
       {
         id: 'srecanja',
-        title: 'Enostavna zborna mesta',
-        paragraphs: [
-          'Privzeto je "pod spomenikom" — pod Prešernovim spomenikom. Viden je z vsakega vhoda, nemogoče ga je zgrešiti in domačini bodo predlagali ravno njega.',
-          'Rezervni načini, ki tudi delujejo: stopnice rožnate cerkve na severni strani, srednji lok Tromostovja ali katere od kavarnih teras na severni strani. Če dogovarjate zborno mesto, imenujte orientacijsko točko, ne ulico — imena ulic okoli trga se menjavajo vsak blok.',
+        title: 'Čez Mesarski most nazaj k spomeniku',
+        steps: [
+          'Ob tržnici poiščite Mesarski most z bronastimi kipi. Prečkajte ga do Petkovškovega nabrežja.',
+          'Na koncu mostu zavijte levo. Reka naj bo na vaši levi. Na nasprotnem bregu zdaj vidite arkade, ob katerih ste pravkar hodili.',
+          'Pri Tromostovju ostanite na tem bregu in se odpravite čez trg do Prešernovega spomenika. Če znova prečkate reko, boste spet na strani tržnice.',
         ],
       },
       {
         id: 'napake',
-        title: 'Napak pri orientaciji, ki se jih izogibajte',
-        bullets: [
-          'Prešernov trg ni Kongresni trg: tisti je severozahodno ob gradu in univerzi, 6–8 minut hoda stran.',
-          'Grad ni "takoj za" trgom — je 15–20 minut hoda v klanec skozi staro mesto.',
-          'Tržnica ni na trgu — je 8–10 minut stran ob vodi.',
-          'Avti ne morejo do trga; če voznik reče "peljem te na Prešernov trg", misli rob peše cone, 1–2 minuti hoda od nje.',
+        title: 'Kje se dobiti, če prihajate z različnih bregov?',
+        paragraphs: [
+          'Dogovor »pri mostu« je pri treh mostovih precej ohlapen. Raje sporočite: »Čakam te pod Prešernovim spomenikom na strani, ki gleda proti reki.« Če je pri spomeniku gneča, se dogovorite za srečanje ob strani cerkvenih stopnic, da pustite vhod prost.',
         ],
       },
     ],
     faq: [
-      {
-        question: 'Kako najdem Prešernov trg z avtobusne postaje?',
-        answer:
-          'Z postaje po Slovenski cesti proti jugozahodu približno 700 metrov — okoli 10 minut hoda. Trg se odpre pred vami, Tromostovje je naravnost naprej.',
-      },
-      {
-        question: 'Je Prešernov trg isti kot Kongresni trg?',
-        answer:
-          'Ne. Kongresni trg leži severozahodno od starega mesta ob gradu. Med njima je 6–8 minut hoda; imena ločite že pri dogovarjanju.',
-      },
-      {
-        question: 'Kje se domačini dobivajo na Prešernovem trgu?',
-        answer: 'Pod Prešernovim spomenikom — "pod spomenikom", standardno zborno mesto v Ljubljani.',
-      },
-      {
-        question: 'Ali lahko pridem s kolom do trga?',
-        answer:
-          'Ne. Trg in okolica sta peš cona. Parkirajte v garaži na robu središča in pridite peš, ali prosite taksi, da vas odpelje do roba peše cone.',
-      },
-      {
-        question: 'Kje je najbližji dostop do reke s trga?',
-        answer: 'Nabrežje se prične minuto južno od cerkve; od tam je tržnica 8–10 minut po vodi.',
-      },
+      { question: 'Kaj naj vpišem v zemljevid?', answer: 'Vpišite »Prešernov trg, Ljubljana«. Če izberete Tromostovje, vas lahko zemljevid usmeri na sredino mostu, stran od spomenika.' },
+      { question: 'Ali sta Mestni trg in Prešernov trg na istem bregu?', answer: 'Ne. Z Mestnega trga pri Mestni hiši pojdite po Stritarjevi ulici in čez Tromostovje proti frančiškanski cerkvi.' },
+      { question: 'Ali moram po stopnicah ob mostu?', answer: 'Stopnice s stranskih mostov vodijo na terase tik nad reko. Za pot v staro mestno jedro nadaljujte čez most brez spusta na terase.' },
+      { question: 'Kje si lahko ogledam vse tri mostove, če nimam časa za krožno pot?', answer: 'Pojdite čez srednji most in se na drugem bregu ozrite proti trgu. Vrnite se po enem od stranskih mostov, da vidite Tromostovje še od strani.' },
+      { question: 'Prišel sem do Robbovega vodnjaka. Kako od tam do tržnice?', answer: 'Vrnite se po Stritarjevi ulici do reke. Tik pred Tromostovjem zavijte desno proti arkadam in ostanite na tem bregu.' },
+      { question: 'Kako pridem s Petkovškovega nabrežja na Prešernov trg?', answer: 'Pri Mesarskem mostu se obrnite proti tržnici na drugem bregu. Zavijte desno po nabrežju in nadaljujte do Tromostovja. Reke vam ni treba prečkati.' },
     ],
-    related: ['station-to-square', 'one-hour-walk', 'triple-bridge', 'congress-square'],
-    updated: 'Viri: Visit Ljubljana, geometrija OpenStreetMap. Oddaljenosti preverjene oktober 2026.',
+    sources: [
+      { label: 'Visit Ljubljana – Tromostovje', href: 'https://www.visitljubljana.com/sl/poi/tromostovje' },
+      { label: 'Visit Ljubljana – Mesarski most', href: 'https://www.visitljubljana.com/sl/poi/mesarski-most' },
+    ],
+    related: ['mestni-trg', 'central-market', 'butchers-bridge', 'river-bridges-walk', 'station-to-square'],
+    updated: 'Opis poti pregledan decembra 2026.',
   },
 
   'station-to-square': {
