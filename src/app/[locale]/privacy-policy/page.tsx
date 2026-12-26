@@ -48,6 +48,7 @@ function PrivacyContent() {
         <div className="w-12 h-0.5 mb-10" style={{ background: 'var(--accent)' }} />
 
         <div className="space-y-8">
+          <p>{({"en": "This site does not automatically request weather data. If you follow an external link, the destination’s privacy policy applies.", "zh": "本站不会自动请求天气数据。打开外部链接后，适用目标网站的隐私政策。", "sl": "To spletno mesto ne pridobiva vremenskih podatkov samodejno. Ob obisku zunanje povezave velja pravilnik o zasebnosti ciljnega spletnega mesta.", "de": "Diese Website ruft Wetterdaten nicht automatisch ab. Für externe Links gilt die Datenschutzerklärung der Zielwebsite.", "es": "Este sitio no consulta automáticamente datos meteorológicos. Si sigues un enlace externo, se aplica la política de privacidad del sitio de destino.", "it": "Questo sito non acquisisce automaticamente dati meteorologici. Se segui un link esterno, si applica l’informativa sulla privacy del sito di destinazione."})[locale as "en" | "zh" | "sl" | "de" | "es" | "it"] ?? "To spletno mesto ne pridobiva vremenskih podatkov samodejno. Ob obisku zunanje povezave velja pravilnik o zasebnosti ciljnega spletnega mesta."}</p>
           {sections.map((section, i) => (
             <div key={i}>
               <h2 className="font-display text-xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>

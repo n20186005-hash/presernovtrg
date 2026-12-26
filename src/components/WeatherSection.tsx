@@ -1,7 +1,5 @@
-import WeatherView from './WeatherView';
-
-const LAT = 46.0514;
-const LON = 14.506;
+import { getLocale } from 'next-intl/server';
+const officialForecastUrl = "https://vreme.arso.gov.si/napoved?locationId=15547";
 
 export type CurrentWeather = {
   temperature: number;
@@ -31,69 +29,58 @@ export type DayForecast = {
   uv: number;
 };
 
-/**
- * Pulls live conditions + a multi-day forecast on the server and caches the
- * response for 30 minutes. Visitors only ever see the resulting numbers.
- */
-export default async function WeatherSection() {
-  const url =
-    `https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}` +
-    `&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,wind_speed_10m,wind_direction_10m,uv_index` +
-    `&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,wind_speed_10m_max,uv_index_max` +
-    `&timezone=Europe%2FLjubljana&forecast_days=7&wind_speed_unit=kmh&alerts=true`;
-
-  let current: CurrentWeather | null = null;
-  let daily: DayForecast[] = [];
-  let observationTime = '';
-  let alerts: WeatherAlert[] = [];
-
-  try {
-    const res = await fetch(url, { next: { revalidate: 1800 } });
-    if (res.ok) {
-      const json = (await res.json()) as any;
-      const c = json.current;
-      current = {
-        temperature: Math.round(c.temperature_2m),
-        feelsLike: Math.round(c.apparent_temperature),
-        humidity: c.relative_humidity_2m,
-        code: c.weather_code,
-        isDay: c.is_day === 1,
-        windKmh: Math.round(c.wind_speed_10m),
-        windDir: Math.round(c.wind_direction_10m),
-        precipitation: c.precipitation,
-        uv: typeof c.uv_index === 'number' ? c.uv_index : null,
-      };
-      observationTime = c.time;
-      const d = json.daily;
-      daily = d.time.map((date: string, i: number) => ({
-        date,
-        code: d.weather_code[i],
-        tmax: Math.round(d.temperature_2m_max[i]),
-        tmin: Math.round(d.temperature_2m_min[i]),
-        precipSum: d.precipitation_sum[i],
-        precipProb: d.precipitation_probability_max[i],
-        windMax: Math.round(d.wind_speed_10m_max[i]),
-        uv: d.uv_index_max[i],
-      }));
-      if (Array.isArray(json.alerts)) {
-        alerts = json.alerts
-          .filter((a: any) => a && typeof a.event === 'string')
-          .slice(0, 3)
-          .map((a: any) => ({ event: a.event, description: a.description }));
-      }
-    }
-  } catch {
-    current = null;
+const forecastCopy = {
+  "en": {
+    "heading": "Weather in Ljubljana",
+    "intro": "Check the official city forecast before visiting the square.",
+    "link": "ARSO weather forecast for Ljubljana",
+    "privacy": "This site does not automatically request weather data. If you follow an external link, the destination’s privacy policy applies."
+  },
+  "zh": {
+    "heading": "卢布尔雅那天气",
+    "intro": "到访广场前可查看官方城区预报。",
+    "link": "斯洛文尼亚环境署：卢布尔雅那天气预报",
+    "privacy": "本站不会自动请求天气数据。打开外部链接后，适用目标网站的隐私政策。"
+  },
+  "sl": {
+    "heading": "Vreme v Ljubljani",
+    "intro": "Pred obiskom trga preverite uradno napoved za mesto.",
+    "link": "Napoved ARSO za Ljubljano",
+    "privacy": "To spletno mesto ne pridobiva vremenskih podatkov samodejno. Ob obisku zunanje povezave velja pravilnik o zasebnosti ciljnega spletnega mesta."
+  },
+  "de": {
+    "heading": "Wetter in Ljubljana",
+    "intro": "Prüfen Sie vor dem Besuch des Platzes die offizielle Vorhersage für die Stadt.",
+    "link": "ARSO-Wettervorhersage für Ljubljana",
+    "privacy": "Diese Website ruft Wetterdaten nicht automatisch ab. Für externe Links gilt die Datenschutzerklärung der Zielwebsite."
+  },
+  "es": {
+    "heading": "El tiempo en Liubliana",
+    "intro": "Consulta el pronóstico oficial de la ciudad antes de visitar la plaza.",
+    "link": "Pronóstico de ARSO para Liubliana",
+    "privacy": "Este sitio no consulta automáticamente datos meteorológicos. Si sigues un enlace externo, se aplica la política de privacidad del sitio de destino."
+  },
+  "it": {
+    "heading": "Meteo a Lubiana",
+    "intro": "Consulta le previsioni ufficiali per la città prima di visitare la piazza.",
+    "link": "Previsioni ARSO per Lubiana",
+    "privacy": "Questo sito non acquisisce automaticamente dati meteorologici. Se segui un link esterno, si applica l’informativa sulla privacy del sito di destinazione."
   }
+};
 
-  if (!current) return null;
-
+export default async function WeatherSection() {
+  const locale = await getLocale();
+  const copy = forecastCopy[locale as keyof typeof forecastCopy] ?? forecastCopy.sl;
   return (
-    <WeatherView
-      current={current}
-      daily={daily}
-      observationTime={observationTime}
-      alerts={alerts}
-    />
+    <section className="section-padding" style={{ background: 'var(--bg-primary)' }}>
+      <div className="max-w-6xl mx-auto px-4">
+        <h2 className="text-3xl md:text-4xl font-bold mb-3">{copy.heading}</h2>
+        <p className="mb-4">{copy.intro}</p>
+        <ul className="space-y-2">
+          <li><a className="underline underline-offset-4" href={officialForecastUrl} rel="noreferrer">{copy.link}</a></li>
+        </ul>
+        <p className="mt-4 text-sm" style={{ color: 'var(--text-muted)' }}>{copy.privacy}</p>
+      </div>
+    </section>
   );
 }

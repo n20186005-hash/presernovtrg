@@ -1162,7 +1162,7 @@ export const EN_TOPICS: Record<TopicSlug, TopicContent> = {
       {
         question: 'Does this site recommend specific hotels?',
         answer:
-          'No. This is an independent, non-profit guide; we compare areas and practical trade-offs rather than list properties.',
+          'No. This is an independent guide; we compare areas and practical trade-offs rather than list properties.',
       },
     ],
     related: ['station-to-square', 'one-hour-walk', 'christmas-market', 'map'],

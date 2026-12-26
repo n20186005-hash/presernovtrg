@@ -374,7 +374,7 @@
   "visitor": {
     "title": "Visitor Services & Nearby Facilities",
     "subtitle": "A practical, type-neutral overview — we describe categories, not individual businesses.",
-    "note": "As a non-profit information site we do not recommend specific shops, cafés or hotels; the list groups the types of services you can find around the square.",
+    "note": "This guide does not recommend specific shops, cafés or hotels; the list groups the types of services you can find around the square.",
     "items": [
       {
         "name": "Public restrooms",
@@ -794,7 +794,7 @@
   },
   "officialManagement": {
     "title": "Independent Site Notice",
-    "text": "This website is an independent, non-profit travel information guide about Prešernov trg.\nIt is not operated by, affiliated with, endorsed by, or speaking on behalf of Turizem Ljubljana, the City of Ljubljana, or any other official institution.\n\nFor official announcements, permits and administrative matters, please refer to the relevant public authorities directly.",
+    "text": "This website is an independent travel information guide about Prešernov trg.\nIt is not operated by, affiliated with, endorsed by, or speaking on behalf of Turizem Ljubljana, the City of Ljubljana, or any other official institution.\n\nFor official announcements, permits and administrative matters, please refer to the relevant public authorities directly.",
     "officialResourcesTitle": "Public Reference Links",
     "officialLinks": {
       "sloveniaInfo": "Slovenia travel information",

@@ -374,7 +374,7 @@
   "visitor": {
     "title": "Servicios para visitantes y equipamientos cercanos",
     "subtitle": "Una visión práctica y neutral: describimos categorías, no comercios concretos.",
-    "note": "Como sitio informativo sin ánimo de lucro, no recomendamos tiendas, cafeterías ni hoteles concretos; la lista agrupa los tipos de servicios que hay cerca de la plaza.",
+    "note": "En esta guía independiente no recomendamos tiendas, cafeterías ni hoteles concretos; la lista agrupa los tipos de servicios que hay cerca de la plaza.",
     "items": [
       {
         "name": "Aseos públicos",
@@ -794,7 +794,7 @@
   },
   "officialManagement": {
     "title": "Aviso de sitio independiente",
-    "text": "Este sitio web es una guía independiente y sin ánimo de lucro sobre la Plaza Prešeren.\nNo está gestionado por Turizem Ljubljana, el Ayuntamiento de Liubliana ni ninguna otra institución oficial, tampoco está afiliado, autorizado ni habla en su nombre.\n\nPara anuncios oficiales, permisos y asuntos administrativos, consulta directamente a las autoridades públicas competentes.",
+    "text": "Este sitio web es una guía independiente sobre la Plaza Prešeren.\nNo está gestionado por Turizem Ljubljana, el Ayuntamiento de Liubliana ni ninguna otra institución oficial, tampoco está afiliado, autorizado ni habla en su nombre.\n\nPara anuncios oficiales, permisos y asuntos administrativos, consulta directamente a las autoridades públicas competentes.",
     "officialResourcesTitle": "Enlaces públicos de referencia",
     "officialLinks": {
       "sloveniaInfo": "Información de viaje de Eslovenia",

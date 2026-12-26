@@ -374,7 +374,7 @@
   "visitor": {
     "title": "Storitve za obiskovalce in bližnja ponudba",
     "subtitle": "Praktičen, nevtralen pregled – opisujemo vrste storitev, ne posameznih ponudnikov.",
-    "note": "Kot neprofitna informativna stran ne priporočamo konkretnih trgovin, kavarn ali hotelov; seznam združuje vrste storitev okoli trga.",
+    "note": "V tem neodvisnem vodniku ne priporočamo konkretnih trgovin, kavarn ali hotelov; seznam združuje vrste storitev okoli trga.",
     "items": [
       {
         "name": "Javna stranišča",
@@ -794,7 +794,7 @@
   },
   "officialManagement": {
     "title": "Obvestilo o neodvisnosti spletne strani",
-    "text": "Ta spletna stran je neodvisen, neprofiten informativni vodnik o Prešernovem trgu.\nNe upravlja je Turizem Ljubljana, Mestna občina Ljubljana ali katera koli druga uradna ustanova, z njimi ni povezana, ni od njih pooblaščena in ne govori v njihovem imenu.\n\nZa uradna obvestila, dovoljenja in upravne zadeve se obrnite neposredno na pristojne javne organe.",
+    "text": "Ta spletna stran je neodvisen informativni vodnik o Prešernovem trgu.\nNe upravlja je Turizem Ljubljana, Mestna občina Ljubljana ali katera koli druga uradna ustanova, z njimi ni povezana, ni od njih pooblaščena in ne govori v njihovem imenu.\n\nZa uradna obvestila, dovoljenja in upravne zadeve se obrnite neposredno na pristojne javne organe.",
     "officialResourcesTitle": "Javne referenčne povezave",
     "officialLinks": {
       "sloveniaInfo": "Potovalne informacije o Sloveniji",

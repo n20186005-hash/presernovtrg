@@ -374,7 +374,7 @@
   "visitor": {
     "title": "Besucherservice & nahe Einrichtungen",
     "subtitle": "Eine praktische, neutrale Übersicht – wir beschreiben Kategorien, keine einzelnen Anbieter.",
-    "note": "Als gemeinnützige Informationsseite empfehlen wir keine bestimmten Geschäfte, Cafés oder Hotels; die Liste ordnet die Arten von Angeboten rund um den Platz.",
+    "note": "In diesem unabhängigen Reiseführer empfehlen wir keine bestimmten Geschäfte, Cafés oder Hotels; die Liste ordnet die Arten von Angeboten rund um den Platz.",
     "items": [
       {
         "name": "Öffentliche Toiletten",
@@ -794,7 +794,7 @@
   },
   "officialManagement": {
     "title": "Hinweis zur Unabhängigkeit der Website",
-    "text": "Diese Website ist ein unabhängiger, gemeinnütziger Reiseführer über den Prešeren-Platz.\nSie wird weder von Turizem Ljubljana, der Stadt Ljubljana noch von einer anderen offiziellen Institution betrieben, beauftragt, unterstützt oder vertreten.\n\nFür offizielle Bekanntmachungen, Genehmigungen und Verwaltungsangelegenheiten wenden Sie sich bitte direkt an die zuständigen öffentlichen Stellen.",
+    "text": "Diese Website ist ein unabhängiger Reiseführer über den Prešeren-Platz.\nSie wird weder von Turizem Ljubljana, der Stadt Ljubljana noch von einer anderen offiziellen Institution betrieben, beauftragt, unterstützt oder vertreten.\n\nFür offizielle Bekanntmachungen, Genehmigungen und Verwaltungsangelegenheiten wenden Sie sich bitte direkt an die zuständigen öffentlichen Stellen.",
     "officialResourcesTitle": "Öffentliche Referenzlinks",
     "officialLinks": {
       "sloveniaInfo": "Reiseinformationen zu Slowenien",
