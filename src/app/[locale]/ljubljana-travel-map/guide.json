@@ -1,0 +1,518 @@
+{
+  "sl": {
+    "title": "Zemljevid Ljubljane | Pet poti s Prešernovega trga",
+    "description": "Izberite sprehod ali izlet na Ig. Primerjajte 15 postankov, čas hoje, družinske vstopnice in pot do kolišča.",
+    "heading": "Pet poti po Ljubljani s Prešernovega trga",
+    "intro": "Začnite pri pesniku in glede na čas izberite barvo. Le za grad in Barje potrebujete urnik. Številke kažejo vrstni red postankov. Izsek za Ig prikazuje le zaporedje. Razdalje niso v merilu.",
+    "routes": [
+      {
+        "name": "Kultura · Počasi do Mestne hiše",
+        "tip": "Za neoviran pogled na pročelja pridite zgodaj. Vsi trije postanki na prostem so brezplačni in brez rezervacije. Na Mestnem trgu si privoščite kavo.",
+        "steps": [
+          "Pred prihodom skupin se ob pesnikovem kipu ozrite proti rožnati cerkvi.",
+          "Stopite do ograje in primerjajte srednji most s stranskima brvema.",
+          "Prečkajte most in po Stritarjevi nadaljujte do vodnjaka. Poiščite uro nad arkadami rotovža."
+        ]
+      },
+      {
+        "name": "Narava · Tivoli pozno spomladi",
+        "tip": "Za mirno dopoldne se odpravite na zahod. Zunanji ogled je brezplačen in brez rezervacije. V dežju ostanite na širokem sprehajališču in izpustite rozarij.",
+        "steps": [
+          "Po Čopovi in Cankarjevi pojdite skozi podhod. V krošnjah opazujte ptice.",
+          "Sledite svetilkam do terase gradu. Pred poldnevom se ozrite nazaj po drevoredu.",
+          "Zavijte proti jugu do ribnika. V času cvetenja ob rastlinjaku poiščite vrtnico Ljubljana."
+        ]
+      },
+      {
+        "name": "Reka · Trije mostovi v večerni svetlobi",
+        "tip": "V notranjosti Slovenije se sprehod ob vodi vije ob Ljubljanici. Za brezplačno fotografiranje brez plovbe ostanite na bregu ob trgu. Ob mokrih stopnicah izberite zgornjo pot.",
+        "steps": [
+          "Mimo kavarn se odpravite proti jugu. Pred sončnim zahodom ujemite stebre nad gladino.",
+          "Po istem bregu se vrnite do treh mostov. Odseve opazujte ob strani, da ne ovirate prehoda.",
+          "Nadaljujte po Petkovškovem nabrežju. V zadnji svetlobi fotografirajte arkade tržnice čez reko."
+        ]
+      },
+      {
+        "name": "Družine · Zmaji, sadje in lutke",
+        "tip": "Izberite dopoldne med tednom. Most in dostop do stojnic sta brezplačna. Pred nakupom primerjajte skupno ceno za grad in povratno vzpenjačo. Za čakanje in malico prištejte 30 min.",
+        "steps": [
+          "Po Petkovškovem nabrežju pojdite proti vzhodu in s pločnika preštejte zmaje.",
+          "Čez most proti jugu in desno na Vodnikov trg po sadje pred kosilom. Ob nedeljah in praznikih je odprta tržnica zaprta.",
+          "Peš do Krekovega trga in z vzpenjačo na grad. Z ustrezno vstopnico obiščite Lutkovni muzej. Za vrnitev na trg z vzpenjačo in peš računajte 25–40 min."
+        ]
+      },
+      {
+        "name": "Podeželje · Čez barje na Igu",
+        "tip": "Za pohodnike v suhem vremenu. Do Ajdovščine je 5–10 min hoje, nato z 19I do Ig AP (25–40 min v vsako smer). Pred odhodom preverite obe vožnji in sezonski termin vodenja. Za čakanje in kosilo dodajte uro.",
+        "steps": [
+          "Dopoldne peš do Govekarjeve ceste 5. Vstopnico kupite tam ali na spletu in začnite z razstavo.",
+          "Peš sledite oznakam in se ustavite ob jarkih. Od hiše do kolišča je skupaj približno 2 km. Zaščitite se pred soncem.",
+          "Nadaljujte po makadamu in lesenem podestu. Vstop je z vstopnico in vodnikom ob določeni uri. Do avtobusa na Igu računajte 35–50 min hoje."
+        ]
+      }
+    ],
+    "tips": "Pred odhodom",
+    "practical": "Minute so ocene poti in nato postanka. Vstopnice in zavarovanje shranite za dostop brez povezave. Preverite potni list, vizum, gostovanje in adapter. Vzemite kartico in manjše evrske bankovce. Na tržnici pazite na dragocenosti in pred cerkvijo pustite prost prehod.",
+    "faq": [
+      {
+        "q": "Kaj lahko vidim v eni uri?",
+        "a": "Izberite postanke 1–3 brez kave. Po Stritarjevi se vrnete v približno desetih minutah."
+      },
+      {
+        "q": "Gre tudi brez avtomobila?",
+        "a": "Prve tri poti opravite peš, četrta vključuje vzpenjačo, peta avtobus 19I."
+      },
+      {
+        "q": "Kaj pa ob zaprti tržnici?",
+        "a": "Ob arkadah nadaljujte do Krekovega trga in ostanite dlje na gradu."
+      },
+      {
+        "q": "Lahko na kolišče vstopim kadar koli?",
+        "a": "Ne. Preverite uro vodenja. Če ne ustreza, izberite Tivoli."
+      }
+    ],
+    "labels": [
+      "Zemljevid poti",
+      "Pogosta vprašanja",
+      "Uradne informacije",
+      "Znamenitosti v bližini"
+    ],
+    "time": "Pot / postanek",
+    "offer": [
+      "Za razlago ob poti Ljubljana Tourism ponuja dvourni sprehod v angleščini čez Prešernov trg in Tromostovje mimo tržnice, stolnice in Zmajskega mostu z vožnjo z vzpenjačo na grad. Ogled notranjosti gradu se doplača. Trg lahko obiščete sami brezplačno.",
+      "Preverite termine vodenja na Viatorju",
+      "Plačana povezava. Ob rezervaciji lahko prejmemo provizijo. Klik vas preusmeri na Viator, ki prejme oznako kampanje in uporablja svoj pravilnik o zasebnosti.",
+      "Zasebnost"
+    ]
+  },
+  "en": {
+    "title": "Ljubljana travel map | Five routes from Prešeren Square",
+    "description": "Choose a walk or a day in Ig. Compare 15 stops, walking times, family tickets and the last leg to the pile dwellings.",
+    "heading": "Five ways to explore Ljubljana from Prešeren Square",
+    "intro": "Start at the poet’s statue. Pick one colour by the time you have. Only the castle and the marsh trip need a timetable. Numbers follow the walk. The Ig inset shows the sequence only. Distances are schematic.",
+    "routes": [
+      {
+        "name": "Culture · A slow walk to Town Hall",
+        "tip": "Go early for clear views of the façades. All three outdoor stops are free and need no booking. Allow time for coffee in Mestni trg.",
+        "steps": [
+          "At the square, look from the poet towards the pink church before the groups arrive.",
+          "Walk to the railings. Compare the central span with the two pedestrian fans.",
+          "Cross and follow Stritarjeva to the fountain. Face the clock above the Town Hall arcade."
+        ]
+      },
+      {
+        "name": "Nature · Tivoli in late spring",
+        "tip": "For a quieter morning head west. The outdoor walk is free without reservations. If it rains, stay on the wide avenue and skip the garden.",
+        "steps": [
+          "Walk via Čopova and Cankarjeva, then through the underpass. Look for birds in the canopy.",
+          "Follow the lamps uphill to the mansion terrace. Look back along the trees before noon.",
+          "Turn south towards the pond. Look for the Ljubljana rose by the glasshouse while roses bloom."
+        ]
+      },
+      {
+        "name": "River · Three bridges in evening light",
+        "tip": "Inland Ljubljana has the Ljubljanica for a waterfront. Stay on the square side for a free photo walk without boat tickets. Take the upper path if the steps are wet.",
+        "steps": [
+          "Walk south along the cafés. Frame the columns against the water before sunset.",
+          "Retrace the bank to the three spans. Stop off the crossing for reflections.",
+          "Continue along Petkovškovo nabrežje. Catch the market arcades across the river in the last light."
+        ]
+      },
+      {
+        "name": "Families · Dragons, fruit and puppets",
+        "tip": "Choose a weekday morning. Bridges and outdoor stalls are free. Check the combined castle and return funicular fare before buying separately. Allow 30 min for queues and a snack.",
+        "steps": [
+          "Follow Petkovškovo east. Count the dragons from the pavement.",
+          "Cross south and turn right to Vodnikov trg. Pick fruit before lunch. Outdoor stalls close Sundays and holidays.",
+          "Walk to Krekov trg and ride up. Visit the puppet museum with a suitable ticket. Allow 25–40 min back to the square by funicular and on foot."
+        ]
+      },
+      {
+        "name": "Countryside · The marsh trail at Ig",
+        "tip": "For walkers on a dry day. Walk 5–10 min to Ajdovščina. Take 19I to Ig AP (25–40 min each way). Check both buses and the seasonal guided slot before leaving. Budget an hour for waits and lunch.",
+        "steps": [
+          "Walk to Govekarjeva cesta 5 in the morning. Buy admission here or online and start with the exhibition.",
+          "Follow the signs on foot. Pause by the drainage channels. Allow about 2 km in all from the House to the settlement. Bring sun protection.",
+          "Continue on gravel and boards. Entry requires a ticket and guide at a set time. Walk back to Ig in 35–50 min before the return bus."
+        ]
+      }
+    ],
+    "tips": "Before leaving",
+    "practical": "Times in minutes are estimates for travel and then the visit. Save tickets and insurance offline, check passport and visa rules, roaming and your plug adapter. Carry a card and small euro notes. Keep valuables close at the market and leave church doorways clear.",
+    "faq": [
+      {
+        "q": "Which route fits an hour?",
+        "a": "Take stops 1–3 and skip coffee. Return along Stritarjeva in about ten minutes."
+      },
+      {
+        "q": "Do I need a car?",
+        "a": "The first three routes are on foot. The fourth adds a funicular and the fifth uses bus 19I."
+      },
+      {
+        "q": "What if the market is closed?",
+        "a": "Follow the arcades to Krekov trg and spend more time at the castle."
+      },
+      {
+        "q": "Can I enter the village whenever I arrive?",
+        "a": "No. Confirm the guided time first. If it does not fit, choose Tivoli instead."
+      }
+    ],
+    "labels": [
+      "Walking map",
+      "Practical questions",
+      "Official information",
+      "Nearby sights"
+    ],
+    "time": "Travel / stay",
+    "offer": [
+      "For commentary along the way, Ljubljana Tourism offers a two-hour English walk covering Prešeren Square, Triple Bridge, the market, cathedral and Dragon Bridge with a castle funicular ride. Castle interiors cost extra. The square remains free to explore independently.",
+      "Check tour dates on Viator",
+      "Affiliate link. We may earn a commission if you book. Clicking takes you to Viator, which receives a campaign identifier and applies its own privacy policy.",
+      "Privacy"
+    ]
+  },
+  "de": {
+    "title": "Ljubljana Stadtplan | Fünf Wege ab dem Prešeren-Platz",
+    "description": "Wählen Sie einen Spaziergang oder einen Ausflug nach Ig. Vergleichen Sie 15 Stationen, Gehzeiten, Familientickets und den Weg zu den Pfahlbauten.",
+    "heading": "Ljubljana auf fünf Wegen ab dem Prešeren-Platz",
+    "intro": "Am Dichterdenkmal wählen Sie je nach Zeit eine Farbe. Nur für Burg und Moor brauchen Sie einen Zeitplan. Die Zahlen zeigen die Reihenfolge, der Ausschnitt für Ig nur den Ablauf. Die Karte ist nicht maßstabsgetreu.",
+    "routes": [
+      {
+        "name": "Kultur · Gemächlich zum Rathaus",
+        "tip": "Früh sind die Fassaden gut zu sehen. Alle drei Außenstopps sind kostenlos und ohne Reservierung möglich. Planen Sie einen Kaffee am Mestni trg ein.",
+        "steps": [
+          "Schauen Sie vor Ankunft der Gruppen vom Dichter zur rosa Kirche.",
+          "Gehen Sie ans Geländer und vergleichen Sie die mittlere Brücke mit den beiden seitlichen Fußgängerbrücken.",
+          "Über die Brücke und die Stritarjeva zum Brunnen gehen. Suchen Sie die Uhr über den Rathausarkaden."
+        ]
+      },
+      {
+        "name": "Natur · Tivoli im späten Frühling",
+        "tip": "Für einen ruhigen Vormittag geht es nach Westen. Der Spaziergang im Freien ist gratis und ohne Anmeldung. Bleiben Sie bei Regen auf der breiten Promenade und lassen Sie den Rosengarten aus.",
+        "steps": [
+          "Über Čopova und Cankarjeva durch die Unterführung gehen. Beobachten Sie Vögel in den Baumkronen.",
+          "Folgen Sie den Laternen zur Schlossterrasse. Blicken Sie vor Mittag die Allee hinunter.",
+          "Südwärts zum Teich gehen. Suchen Sie zur Blütezeit am Gewächshaus die Rose Ljubljana."
+        ]
+      },
+      {
+        "name": "Fluss · Drei Brücken im Abendlicht",
+        "tip": "Im Binnenland bietet die Ljubljanica schöne Uferblicke. Auf der Platzseite fotografieren Sie kostenlos ohne Bootsfahrt. Bei nassen Stufen oben bleiben.",
+        "steps": [
+          "An den Cafés entlang nach Süden gehen. Vor Sonnenuntergang die Säulen über dem Wasser einfangen.",
+          "Am selben Ufer zu den drei Brücken zurückgehen. Spiegelungen abseits des Durchgangs aufnehmen.",
+          "Am Petkovškovo nabrežje weitergehen und die Marktarkaden am anderen Ufer im letzten Licht fotografieren."
+        ]
+      },
+      {
+        "name": "Familien · Drachen, Obst und Puppen",
+        "tip": "Am besten werktags vormittags. Brücke und Markt sind frei zugänglich. Vergleichen Sie vor dem Kauf das Kombiticket für Burg und Berg- und Talfahrt. Für Warten und Imbiss 30 min einplanen.",
+        "steps": [
+          "Am Petkovškovo nabrežje ostwärts gehen und vom Gehweg die Drachen zählen.",
+          "Südwärts über die Brücke, dann rechts zum Vodnikov trg. Vor Mittag Obst kaufen. Sonntags und feiertags ist der Freiluftmarkt geschlossen.",
+          "Zum Krekov trg laufen und mit der Standseilbahn hinauffahren. Mit passendem Ticket ins Puppenmuseum. Zurück zum Platz mit Bahn und zu Fuß 25–40 min einplanen."
+        ]
+      },
+      {
+        "name": "Landpartie · Das Moor bei Ig",
+        "tip": "Für Wanderer an trockenen Tagen. 5–10 min zu Fuß zur Ajdovščina, dann 19I bis Ig AP (25–40 min je Richtung). Beide Fahrten und saisonale Führung vorab prüfen. Eine Stunde für Wartezeit und Essen einrechnen.",
+        "steps": [
+          "Vormittags zur Govekarjeva cesta 5 gehen. Eintritt dort oder online kaufen und mit der Ausstellung beginnen.",
+          "Zu Fuß den Schildern folgen, an Entwässerungsgräben pausieren. Vom Haus zur Siedlung insgesamt etwa 2 km. Sonnenschutz mitnehmen.",
+          "Auf Schotter und Holzstegen weitergehen. Einlass nur mit Ticket und Führung zu festen Zeiten. Zum Bus in Ig 35–50 min zurücklaufen."
+        ]
+      }
+    ],
+    "tips": "Vor dem Aufbruch",
+    "practical": "Die Minuten schätzen erst Anreise, dann Aufenthalt. Tickets und Versicherung offline sichern. Pass, Visum, Roaming und Adapter prüfen. Karte und kleine Euroscheine mitnehmen. Auf dem Markt Wertsachen sichern und Kircheneingänge frei halten.",
+    "faq": [
+      {
+        "q": "Was passt in eine Stunde?",
+        "a": "Stationen 1–3 ohne Kaffee. Über die Stritarjeva in etwa zehn Minuten zurück."
+      },
+      {
+        "q": "Geht es ohne Auto?",
+        "a": "Die ersten drei Wege gehen Sie zu Fuß. Beim vierten hilft die Standseilbahn, beim fünften Bus 19I."
+      },
+      {
+        "q": "Was tun, wenn der Markt zu ist?",
+        "a": "An den Arkaden zum Krekov trg weitergehen und länger auf der Burg bleiben."
+      },
+      {
+        "q": "Ist die Siedlung jederzeit zugänglich?",
+        "a": "Nein. Zuerst die Führung prüfen. Passt sie nicht, wählen Sie Tivoli."
+      }
+    ],
+    "labels": [
+      "Wegeplan",
+      "Häufige Fragen",
+      "Offizielle Auskünfte",
+      "Ziele in der Nähe"
+    ],
+    "time": "Weg / Aufenthalt",
+    "offer": [
+      "Für Erläuterungen unterwegs bietet Ljubljana Tourism einen zweistündigen Rundgang auf Englisch mit Prešeren-Platz, Drei Brücken, Markt, Dom, Drachenbrücke und Fahrt mit der Standseilbahn zur Burg an. Innenräume kosten extra. Der Platz ist auf eigene Faust kostenlos.",
+      "Termine bei Viator prüfen",
+      "Werbelink. Bei Buchung erhalten wir möglicherweise eine Provision. Der Klick führt zu Viator und übermittelt eine Kampagnenkennung. Dort gilt die Datenschutzerklärung von Viator.",
+      "Datenschutz"
+    ]
+  },
+  "es": {
+    "title": "Mapa de Liubliana | Cinco rutas desde la plaza Prešeren",
+    "description": "Elige un paseo o una excursión a Ig. Compara 15 paradas, tiempos a pie, entradas familiares y el camino a los palafitos.",
+    "heading": "Cinco rutas para descubrir Liubliana desde la plaza Prešeren",
+    "intro": "Junto al poeta, elige un color según el tiempo disponible. Solo el castillo y el humedal requieren consultar horarios. Los números marcan el orden. El recuadro de Ig solo indica la secuencia. Mapa sin escala.",
+    "routes": [
+      {
+        "name": "Cultura · Sin prisa hasta el ayuntamiento",
+        "tip": "Madruga para ver bien las fachadas. Las tres paradas exteriores son gratuitas y sin reserva. Deja tiempo para un café en Mestni trg.",
+        "steps": [
+          "Desde la estatua del poeta mira hacia la iglesia rosa antes de que lleguen los grupos.",
+          "Acércate a la barandilla y compara el puente central con los dos pasos peatonales laterales.",
+          "Cruza y sigue por Stritarjeva hasta la fuente. Busca el reloj sobre los arcos del ayuntamiento."
+        ]
+      },
+      {
+        "name": "Naturaleza · Tivoli a finales de primavera",
+        "tip": "Para una mañana tranquila, ve al oeste. El paseo exterior es gratuito y sin reserva. Con lluvia, sigue la avenida ancha y deja la rosaleda para otro día.",
+        "steps": [
+          "Ve por Čopova y Cankarjeva y cruza el paso subterráneo. Busca aves en las copas de los árboles.",
+          "Sigue las farolas hasta la terraza de la mansión. Antes del mediodía mira hacia atrás por la alameda.",
+          "Gira al sur hacia el estanque. En época de floración busca la rosa Ljubljana junto al invernadero."
+        ]
+      },
+      {
+        "name": "Río · Tres puentes al atardecer",
+        "tip": "En esta ciudad de interior, el agua la pone el Ljubljanica. Quédate en la orilla de la plaza para hacer fotos gratis sin embarcar. Si los peldaños están mojados, sigue por arriba.",
+        "steps": [
+          "Camina al sur junto a los cafés. Encuadra las columnas sobre el agua antes del ocaso.",
+          "Vuelve por la misma orilla hasta los tres puentes. Fotografía los reflejos sin bloquear el paso.",
+          "Sigue por Petkovškovo nabrežje y capta los soportales del mercado en la orilla opuesta con la última luz."
+        ]
+      },
+      {
+        "name": "Familias · Dragones, fruta y títeres",
+        "tip": "Elige una mañana entre semana. El puente y el mercado son de libre acceso. Compara la entrada combinada del castillo con funicular de ida y vuelta antes de comprar. Añade 30 min para colas y merienda.",
+        "steps": [
+          "Sigue Petkovškovo hacia el este y cuenta los dragones desde la acera.",
+          "Cruza al sur y gira a la derecha hacia Vodnikov trg. Compra fruta antes del mediodía. El mercado al aire libre cierra domingos y festivos.",
+          "Camina hasta Krekov trg y sube en funicular. Visita el museo de títeres con la entrada adecuada. Calcula 25–40 min para volver a la plaza en funicular y a pie."
+        ]
+      },
+      {
+        "name": "Campo · Los humedales de Ig",
+        "tip": "Para caminantes en días secos. Ve a pie a Ajdovščina en 5–10 min y toma el 19I a Ig AP (25–40 min por trayecto). Comprueba ida, vuelta y horario estacional de la visita guiada antes de salir. Reserva una hora para esperas y comida.",
+        "steps": [
+          "Por la mañana camina hasta Govekarjeva cesta 5. Compra la entrada allí o en línea y empieza por la exposición.",
+          "Sigue las señales a pie y para junto a las zanjas de drenaje. Desde la casa hasta el poblado son unos 2 km en total. Lleva protección solar.",
+          "Continúa por grava y pasarelas. Solo se entra con billete y guía a horas fijas. Vuelve a pie en 35–50 min para tomar el autobús en Ig."
+        ]
+      }
+    ],
+    "tips": "Antes de salir",
+    "practical": "Los minutos estiman el traslado y luego la visita. Guarda entradas y seguro sin conexión. Revisa pasaporte, visado, itinerancia y adaptador. Lleva tarjeta y billetes pequeños de euro. Vigila tus objetos en el mercado y deja libres las entradas de las iglesias.",
+    "faq": [
+      {
+        "q": "¿Qué cabe en una hora?",
+        "a": "Las paradas 1–3 sin café. Regresa por Stritarjeva en unos diez minutos."
+      },
+      {
+        "q": "¿Hace falta coche?",
+        "a": "Las tres primeras rutas se hacen a pie. La cuarta usa el funicular y la quinta el autobús 19I."
+      },
+      {
+        "q": "¿Y si el mercado está cerrado?",
+        "a": "Sigue los soportales hasta Krekov trg y dedica más tiempo al castillo."
+      },
+      {
+        "q": "¿Se puede entrar al poblado a cualquier hora?",
+        "a": "No. Confirma primero la visita guiada. Si no encaja, elige Tivoli."
+      }
+    ],
+    "labels": [
+      "Mapa de rutas",
+      "Preguntas frecuentes",
+      "Información oficial",
+      "Lugares cercanos"
+    ],
+    "time": "Trayecto / visita",
+    "offer": [
+      "Para conocer la historia, Ljubljana Tourism ofrece dos horas de paseo en inglés por la plaza Prešeren, el Puente Triple, el mercado, la catedral y el Puente de los Dragones con subida en funicular al castillo. El interior se paga aparte. Visitar la plaza por libre es gratis.",
+      "Consultar fechas en Viator",
+      "Enlace de afiliado. Podemos recibir una comisión si reservas. Al pulsar irás a Viator, que recibe un identificador de campaña y aplica su propia política de privacidad.",
+      "Privacidad"
+    ]
+  },
+  "it": {
+    "title": "Mappa di Lubiana | Cinque percorsi da piazza Prešeren",
+    "description": "Scegli una passeggiata o una gita a Ig. Confronta 15 tappe, tempi a piedi, biglietti per famiglie e percorso fino alle palafitte.",
+    "heading": "Cinque itinerari a Lubiana da piazza Prešeren",
+    "intro": "Alla statua del poeta scegli un colore in base al tempo disponibile. Solo il castello e la palude richiedono di controllare gli orari. I numeri indicano l’ordine. Il riquadro di Ig mostra solo la sequenza. Mappa fuori scala.",
+    "routes": [
+      {
+        "name": "Cultura · A passo lento fino al municipio",
+        "tip": "Arriva presto per vedere bene le facciate. Le tre soste all’aperto sono gratuite e senza prenotazione. Concediti un caffè in Mestni trg.",
+        "steps": [
+          "Prima dell’arrivo dei gruppi guarda dalla statua del poeta verso la chiesa rosa.",
+          "Avvicinati al parapetto e confronta il ponte centrale con le due passerelle laterali.",
+          "Attraversa e segui Stritarjeva fino alla fontana. Cerca l’orologio sopra i portici del municipio."
+        ]
+      },
+      {
+        "name": "Natura · Tivoli in tarda primavera",
+        "tip": "Per una mattinata tranquilla vai a ovest. Il percorso all’aperto è gratuito e senza prenotazione. Se piove resta sul viale largo e salta il roseto.",
+        "steps": [
+          "Segui Čopova e Cankarjeva e passa per il sottopasso. Cerca gli uccelli tra le chiome.",
+          "Segui i lampioni fino alla terrazza della villa. Prima di mezzogiorno voltati a guardare il viale alberato.",
+          "Svolta a sud verso lo stagno. Durante la fioritura cerca la rosa Ljubljana vicino alla serra."
+        ]
+      },
+      {
+        "name": "Fiume · Tre ponti al tramonto",
+        "tip": "In questa città dell’entroterra l’acqua è quella della Ljubljanica. Resta sulla sponda della piazza per scattare foto gratis senza imbarcarti. Se i gradini sono bagnati resta in alto.",
+        "steps": [
+          "Cammina verso sud lungo i caffè. Inquadra le colonne sull’acqua prima del tramonto.",
+          "Torna lungo la stessa riva fino ai tre ponti. Fotografa i riflessi lasciando libero il passaggio.",
+          "Prosegui lungo Petkovškovo nabrežje e cogli l’ultima luce sui portici del mercato di fronte."
+        ]
+      },
+      {
+        "name": "Famiglie · Draghi, frutta e marionette",
+        "tip": "Scegli una mattina infrasettimanale. Ponte e mercato sono ad accesso libero. Prima dell’acquisto confronta il biglietto combinato per castello e funicolare di andata e ritorno. Aggiungi 30 min per coda e spuntino.",
+        "steps": [
+          "Segui Petkovškovo verso est e conta i draghi dal marciapiede.",
+          "Attraversa verso sud e gira a destra per Vodnikov trg. Compra la frutta prima di pranzo. Il mercato all’aperto chiude domenica e festivi.",
+          "Cammina fino a Krekov trg e sali in funicolare. Visita il museo delle marionette con il biglietto adatto. Calcola 25–40 min per tornare in piazza in funicolare e a piedi."
+        ]
+      },
+      {
+        "name": "Campagna · La palude di Ig",
+        "tip": "Per chi ama camminare nelle giornate asciutte. A piedi fino ad Ajdovščina in 5–10 min, poi 19I fino a Ig AP (25–40 min a tratta). Verifica entrambe le corse e gli orari stagionali della guida prima di partire. Lascia un’ora per attese e pranzo.",
+        "steps": [
+          "Al mattino raggiungi a piedi Govekarjeva cesta 5. Acquista il biglietto lì o online e inizia dalla mostra.",
+          "Segui a piedi i cartelli e fermati ai canali di scolo. Dalla casa al villaggio sono circa 2 km in tutto. Porta una protezione solare.",
+          "Continua su ghiaia e passerelle. Ingresso solo con biglietto e guida a orari fissi. Calcola 35–50 min a piedi per tornare al bus a Ig."
+        ]
+      }
+    ],
+    "tips": "Prima di partire",
+    "practical": "I minuti stimati indicano prima il tragitto e poi la sosta. Salva biglietti e assicurazione offline. Verifica passaporto, visto, roaming e adattatore. Porta una carta e banconote di piccolo taglio in euro. Sorveglia gli oggetti al mercato e lascia liberi gli ingressi delle chiese.",
+    "faq": [
+      {
+        "q": "Cosa vedere in un’ora?",
+        "a": "Tappe 1–3 senza caffè. Torna per Stritarjeva in circa dieci minuti."
+      },
+      {
+        "q": "Serve l’auto?",
+        "a": "I primi tre percorsi sono a piedi. Il quarto usa la funicolare, il quinto il bus 19I."
+      },
+      {
+        "q": "E se il mercato è chiuso?",
+        "a": "Segui i portici fino a Krekov trg e dedica più tempo al castello."
+      },
+      {
+        "q": "Si entra nel villaggio a qualsiasi ora?",
+        "a": "No. Verifica prima l’orario della visita guidata. Se non va bene, scegli Tivoli."
+      }
+    ],
+    "labels": [
+      "Mappa dei percorsi",
+      "Domande frequenti",
+      "Informazioni ufficiali",
+      "Luoghi vicini"
+    ],
+    "time": "Tragitto / sosta",
+    "offer": [
+      "Per ascoltare la storia dei luoghi, Ljubljana Tourism propone due ore a piedi in inglese tra piazza Prešeren, Triplice Ponte, mercato, cattedrale e Ponte dei Draghi con salita in funicolare al castello. Gli interni si pagano a parte. La piazza si visita gratis in autonomia.",
+      "Verifica le date su Viator",
+      "Link affiliato. Potremmo ricevere una commissione se prenoti. Il clic porta su Viator, che riceve un codice campagna e applica la propria informativa sulla privacy.",
+      "Privacy"
+    ]
+  },
+  "zh": {
+    "title": "卢布尔雅那旅行地图｜从普列舍伦广场出发的五条路线",
+    "description": "选一条市内散步线或去伊格看高脚屋。对照15站接驳和停留时间，查城堡家庭票与湿地导览时段。",
+    "heading": "从普列舍伦广场出发，五条路线逛卢布尔雅那",
+    "intro": "在诗人像前集合，按手头时间选一种颜色。只有上城堡和去湿地要先对时刻表。数字是游览顺序，伊格小图只表示先后，图上距离不按比例。",
+    "routes": [
+      {
+        "name": "人文｜慢走到市政厅",
+        "tip": "想看完整的建筑立面就早来。三站都看外观，免费免约。到市政厅广场后可留时间喝杯咖啡。",
+        "steps": [
+          "趁旅行团还没到，从广场诗人像旁望向粉红色教堂。",
+          "走到栏杆边，比较中间的桥面和向两侧张开的人行桥。",
+          "过桥沿 Stritarjeva 街走到喷泉，抬头找市政厅拱廊上的钟。"
+        ]
+      },
+      {
+        "name": "生态｜春末的蒂沃利公园",
+        "tip": "想找个清静的上午就往西走。户外步道免费免约。下雨就留在宽阔的林荫道上，略过玫瑰园。",
+        "steps": [
+          "沿 Čopova 和 Cankarjeva 街穿过地下通道，在树冠间找鸟。",
+          "顺着路灯上坡，到庄园露台，趁午前回望整条林荫道。",
+          "向南转往池塘，花期可在温室旁找名为 Ljubljana 的玫瑰。"
+        ]
+      },
+      {
+        "name": "河景｜傍晚拍三座桥",
+        "tip": "这座内陆城市的水岸风景沿卢布尔雅那河展开。留在广场一侧就能免费拍照，不必订船。台阶湿滑时走上层步道。",
+        "steps": [
+          "沿咖啡馆向南走，日落前用河面衬托桥柱。",
+          "沿原岸返回三桥，站在通道一侧拍倒影。",
+          "沿 Petkovškovo 河岸继续走，借最后一缕光拍对岸市场拱廊。"
+        ]
+      },
+      {
+        "name": "亲子｜数龙、挑水果、看木偶",
+        "tip": "选工作日上午。桥和市场都可免费进入。分开买票前先比较城堡加往返缆车的套票，另留30分钟排队和吃点心。",
+        "steps": [
+          "沿 Petkovškovo 河岸向东，从人行道上数龙。",
+          "向南过桥右转到 Vodnikov 广场，午前挑水果。露天摊位周日和节假日休市。",
+          "步行到 Krekov 广场搭缆车上山，选含木偶博物馆的票。下山搭缆车再步行回广场留25–40分钟。"
+        ]
+      },
+      {
+        "name": "乡野｜伊格湿地寻访高脚屋",
+        "tip": "适合喜欢徒步的人选晴天走。步行5–10分钟到 Ajdovščina，坐19I到 Ig AP，单程约25–40分钟。出发前对好往返班次与当季导览时间，等车和午餐留一小时。",
+        "steps": [
+          "上午步行到 Govekarjeva cesta 5，可现场或在线购票，先看展览。",
+          "按标记步行，在排水沟边停看湿地生态。从展馆到聚落全程约2公里，沿途注意防晒。",
+          "继续走碎石路和木栈道。须持票按指定时间跟导游入内。回伊格搭车前留35–50分钟步行。"
+        ]
+      }
+    ],
+    "tips": "出发准备",
+    "practical": "每站分钟数依次为预计接驳和停留时间。离线存好票券和保险，查护照、签证、漫游与插头转换器。带卡和小额欧元，市场里看好财物，教堂门前留出通道。",
+    "faq": [
+      {
+        "q": "只有一小时怎么走？",
+        "a": "走第1–3站，省去咖啡时间。沿 Stritarjeva 街约十分钟可返回。"
+      },
+      {
+        "q": "没车能走吗？",
+        "a": "前三条步行，第四条加缆车，第五条坐19I公交。"
+      },
+      {
+        "q": "市场休息怎么办？",
+        "a": "顺拱廊走向 Krekov 广场，把时间留给城堡。"
+      },
+      {
+        "q": "高脚屋随到随进吗？",
+        "a": "不能。先确认导览时间，赶不上就改去蒂沃利公园。"
+      }
+    ],
+    "labels": [
+      "路线示意图",
+      "常见问题",
+      "官方信息",
+      "周边景点"
+    ],
+    "time": "接驳 / 停留",
+    "offer": [
+      "想听沿途讲解，可选 Ljubljana Tourism 的两小时英语步行团，涵盖普列舍伦广场、三桥、市场、主教座堂和龙桥，含登城堡缆车。城堡内部参观另付费，广场仍可免费自游。",
+      "在 Viator 查看导览日期",
+      "推广链接。预订后本站可能获得佣金。点击将跳转至第三方 Viator，并传递推广活动标识，适用其隐私政策。",
+      "隐私政策"
+    ]
+  }
+}

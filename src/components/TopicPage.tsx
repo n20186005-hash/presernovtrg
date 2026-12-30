@@ -64,6 +64,11 @@ export default function TopicPage({
               >
                 {displayName}
               </h1>
+              {['map', 'river-bridges-walk', 'family-walk', 'half-day-itinerary', 'one-day-itinerary'].includes(slug) && (
+                <a className="block my-4 text-lg underline" href={`${prefix}/ljubljana-travel-map`}>
+                  {sl ? 'Pet poti po Ljubljani s Prešernovega trga' : 'Five ways to explore Ljubljana from Prešeren Square'}
+                </a>
+              )
               <p className="text-lg leading-relaxed max-w-3xl" style={{ color: 'var(--text-secondary)' }}>
                 {profile?.tagline ?? topic.intro}
               </p>

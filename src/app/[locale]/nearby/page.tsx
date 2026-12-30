@@ -54,6 +54,7 @@ export default async function NearbyPage({ params }: Params) {
             </div>
             <h1 className="font-display mt-4 mb-3 text-3xl sm:text-5xl font-semibold">{nearbyLabels[current]}</h1>
             <p className="text-lg" style={{ color: 'var(--text-secondary)' }}>{copy[current].intro}</p>
+            <a className="mt-4 block text-lg underline" href={`${prefix}/ljubljana-travel-map`}>{{sl: 'Pet poti po Ljubljani s Prešernovega trga', en: 'Five ways to explore Ljubljana from Prešeren Square', de: 'Ljubljana auf fünf Wegen ab dem Prešeren-Platz', es: 'Cinco rutas para descubrir Liubliana desde la plaza Prešeren', it: 'Cinque itinerari a Lubiana da piazza Prešeren', zh: '从普列舍伦广场出发，五条路线逛卢布尔雅那'}[current]}</a>
             {copy[current].language && <p className="mt-2" style={{ color: 'var(--text-muted)' }}>{copy[current].language}</p>}
           </div>
         </header>

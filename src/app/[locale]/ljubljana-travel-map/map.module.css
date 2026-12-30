@@ -1,0 +1,48 @@
+.page {
+  background:#fffdf7;
+  color:#223633;
+  max-width:1040px;
+  margin:auto;
+  padding:clamp(16px,4vw,48px);
+  font-size:18px;
+  line-height:1.65;
+  overflow-wrap:anywhere;
+}
+.page nav {display:flex; flex-wrap:wrap; gap:4px 18px}
+.page a {color:#105970; text-decoration:underline; text-underline-offset:4px}
+.page nav a {padding:10px 0}
+.page a[aria-current] {font-weight:bold; color:#993826}
+.page :focus-visible {outline:3px solid #aa3b28; outline-offset:3px}
+.page h1,.page h2 {font-family:Georgia,serif; font-weight:700; line-height:1.2; margin:24px 0 14px}
+.page h1 {font-size:clamp(32px,5vw,56px)}
+.page h2 {font-size:clamp(26px,4vw,36px)}
+.page p {margin:12px 0}
+.grid {display:grid; gap:20px; margin-top:28px; align-items:center}
+.grid svg {display:block; width:100%}
+.grid figcaption {text-align:center; font-size:16px}
+.page .index {display:block; border-left:6px dashed; margin:10px 0; padding:6px 12px; text-decoration:none; font-size:17px}
+.index strong {text-decoration:underline; text-underline-offset:3px}
+.page section {margin-top:32px; border-top:4px dashed; scroll-margin:18px}
+.page ol {list-style:decimal; padding-left:2em}
+.page li {margin:20px 0}
+.page li div {color:#445650; font-size:16px}
+.page li::marker,.page li a,.page summary {font-weight:bold}
+.page summary {cursor:pointer; padding:12px 0; border-top:1px solid #adc3bc}
+@media (min-width:760px) {
+  .grid {grid-template-columns:1fr 1.16fr}
+}
+.page .offer {
+  display:flex;
+  width:100%;
+  min-height:64px;
+  box-sizing:border-box;
+  padding:14px;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background:#07473d;
+  border-radius:10px;
+  font-weight:700;
+  color:white;
+}
+.page .offer:hover {background:#07332e}

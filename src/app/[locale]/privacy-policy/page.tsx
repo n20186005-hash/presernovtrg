@@ -48,6 +48,14 @@ function PrivacyContent() {
         <div className="w-12 h-0.5 mb-10" style={{ background: 'var(--accent)' }} />
 
         <div className="space-y-8">
+          <p>Viator · {{
+  "sl": "Plačana povezava. Ob rezervaciji lahko prejmemo provizijo. Klik vas preusmeri na Viator, ki prejme oznako kampanje in uporablja svoj pravilnik o zasebnosti.",
+  "en": "Affiliate link. We may earn a commission if you book. Clicking takes you to Viator, which receives a campaign identifier and applies its own privacy policy.",
+  "de": "Werbelink. Bei Buchung erhalten wir möglicherweise eine Provision. Der Klick führt zu Viator und übermittelt eine Kampagnenkennung. Dort gilt die Datenschutzerklärung von Viator.",
+  "es": "Enlace de afiliado. Podemos recibir una comisión si reservas. Al pulsar irás a Viator, que recibe un identificador de campaña y aplica su propia política de privacidad.",
+  "it": "Link affiliato. Potremmo ricevere una commissione se prenoti. Il clic porta su Viator, che riceve un codice campagna e applica la propria informativa sulla privacy.",
+  "zh": "推广链接。预订后本站可能获得佣金。点击将跳转至第三方 Viator，并传递推广活动标识，适用其隐私政策。"
+}[locale as Locale]}</p>
           <p>{({"en": "This site does not automatically request weather data. If you follow an external link, the destination’s privacy policy applies.", "zh": "本站不会自动请求天气数据。打开外部链接后，适用目标网站的隐私政策。", "sl": "To spletno mesto ne pridobiva vremenskih podatkov samodejno. Ob obisku zunanje povezave velja pravilnik o zasebnosti ciljnega spletnega mesta.", "de": "Diese Website ruft Wetterdaten nicht automatisch ab. Für externe Links gilt die Datenschutzerklärung der Zielwebsite.", "es": "Este sitio no consulta automáticamente datos meteorológicos. Si sigues un enlace externo, se aplica la política de privacidad del sitio de destino.", "it": "Questo sito non acquisisce automaticamente dati meteorologici. Se segui un link esterno, si applica l’informativa sulla privacy del sito di destinazione."})[locale as "en" | "zh" | "sl" | "de" | "es" | "it"] ?? "To spletno mesto ne pridobiva vremenskih podatkov samodejno. Ob obisku zunanje povezave velja pravilnik o zasebnosti ciljnega spletnega mesta."}</p>
           {sections.map((section, i) => (
             <div key={i}>

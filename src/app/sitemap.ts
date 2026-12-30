@@ -3,6 +3,7 @@ import type { MetadataRoute } from 'next';
 import {
   HREFLANG_TAGS,
   STATIC_PATHS,
+  localeAlternates,
   X_DEFAULT_LOCALE,
   localeUrl,
   routing,
@@ -61,7 +62,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }));
   });
 
-  return [...staticEntries, ...topicEntries];
+  const mapEntries = routing.locales.map((locale) => {
+    const { canonical, languages } = localeAlternates(locale, '/ljubljana-travel-map');
+    return { url: canonical, alternates: { languages } };
+  });
+  return [...staticEntries, ...topicEntries, ...mapEntries];
 }
 
 export const dynamic = 'force-static';
